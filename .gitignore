@@ -1,0 +1,40 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# macOS system files
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Node.js dependencies
+node_modules/
+
+# Local logs
+*.log
+
+# SQLite temporary files
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Automatically generated reports
+reports/automated/

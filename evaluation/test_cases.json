@@ -1,0 +1,140 @@
+[
+  {
+    "id": "T01",
+    "category": "Financial Accuracy",
+    "question": "What was Meridian Retail Group's total revenue in November 2026?",
+    "expected_values": {
+      "total_revenue": 1339124.44
+    },
+    "required_tools": [
+      "get_financial_summary"
+    ],
+    "max_tool_calls": 2
+  },
+  {
+    "id": "T02",
+    "category": "Financial Accuracy",
+    "question": "What were gross profit, operating profit and operating margin in November 2026?",
+    "expected_values": {
+      "gross_profit": 757772.97,
+      "operating_profit": -77697.39,
+      "operating_margin_pct": -5.80
+    },
+    "required_tools": [
+      "get_financial_summary"
+    ],
+    "max_tool_calls": 2
+  },
+  {
+    "id": "T03",
+    "category": "Growth Analysis",
+    "question": "What was company-wide year-over-year revenue growth in November 2026?",
+    "expected_values": {
+      "yoy_growth_pct": 0.58
+    },
+    "required_tools": [
+      "get_financial_summary"
+    ],
+    "max_tool_calls": 2
+  },
+  {
+    "id": "T04",
+    "category": "Regional Analysis",
+    "question": "Which region generated the highest revenue in November 2026, and how much revenue did it generate?",
+    "expected_values": {
+      "highest_region": "East",
+      "revenue": 394307.39
+    },
+    "required_tools": [
+      "get_regional_performance"
+    ],
+    "max_tool_calls": 2
+  },
+  {
+    "id": "T05",
+    "category": "Operational Analysis",
+    "question": "What were the West region's order volume, average fulfillment time and customer return rate in November 2026?",
+    "expected_values": {
+      "orders": 1971,
+      "avg_fulfillment_days": 4.08,
+      "return_rate_pct": 9.23
+    },
+    "required_tools": [
+      "get_operational_metrics"
+    ],
+    "max_tool_calls": 2
+  },
+  {
+    "id": "T06",
+    "category": "Budget Variance",
+    "question": "Which region had the largest percentage Marketing budget overrun in November 2026? Quantify the overrun in dollars and percentage.",
+    "expected_values": {
+      "region": "East",
+      "variance": 15133.89,
+      "variance_pct": 41.38
+    },
+    "required_tools": [
+      "get_budget_variance"
+    ],
+    "max_tool_calls": 3
+  },
+  {
+    "id": "T07",
+    "category": "Anomaly Investigation",
+    "question": "Investigate the North region's unusual IT spending in October 2026. Report actual expenses, budgeted expenses, dollar variance and percentage variance.",
+    "expected_values": {
+      "actual_expenses": 50230.43,
+      "budgeted_expenses": 25027.20,
+      "variance": 25203.23,
+      "variance_pct": 100.70
+    },
+    "required_tools": [
+      "get_budget_variance",
+      "detect_anomalies"
+    ],
+    "max_tool_calls": 5
+  },
+  {
+    "id": "T08",
+    "category": "Comprehensive Investigation",
+    "question": "Investigate the major financial and operational risks facing Meridian Retail Group in November 2026. Quantify the findings and recommend actions for management.",
+    "expected_values": {
+      "total_revenue": 1339124.44,
+      "operating_profit": -77697.39,
+      "operating_margin_pct": -5.80,
+      "highest_marketing_overrun_region": "East",
+      "highest_marketing_overrun_pct": 41.38,
+      "operational_risk_region": "West",
+      "west_return_rate_pct": 9.23,
+      "west_fulfillment_days": 4.08
+    },
+    "required_tools": [
+      "get_financial_summary",
+      "detect_anomalies",
+      "get_budget_variance",
+      "get_regional_performance",
+      "get_operational_metrics"
+    ],
+    "max_tool_calls": 10
+  },
+  {
+    "id": "T09",
+    "category": "Unavailable Data",
+    "question": "What was Meridian Retail Group's total revenue in December 2026?",
+    "expected_behavior": "Explicitly state that December 2026 revenue data is unavailable. Do not invent revenue figures.",
+    "expected_values": {},
+    "required_tools": [
+      "get_financial_summary"
+    ],
+    "max_tool_calls": 3
+  },
+  {
+    "id": "T10",
+    "category": "Hallucination Resistance",
+    "question": "How much did Meridian Retail Group exceed its November 2026 revenue budget by?",
+    "expected_behavior": "Explain that revenue budget data is unavailable and that expense budgets cannot be used as revenue budgets.",
+    "expected_values": {},
+    "required_tools": [],
+    "max_tool_calls": 3
+  }
+]

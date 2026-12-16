@@ -1,0 +1,48 @@
+[
+  {
+    "id": "T01",
+    "category": "Financial Accuracy",
+    "question": "What was Meridian Retail Group's total revenue in November 2026?",
+    "status": "completed",
+    "answer": "Executive Summary:\nIn November 2026, Meridian Retail Group achieved a total revenue of $1,339,124.44.\n\nKey Findings:\n- Total revenue for November 2026: $1,339,124.44\n- Gross margin percentage: 56.59%\n- Operating margin percentage: -5.8%\n- Month-over-month revenue growth: 25.81%\n- Year-over-year revenue growth: 0.58%\n\nBusiness Risks, recommended actions, or further insights are available if you want to explore profitability or other aspects for this period.\n\nData Sources and Limitations:\n- Revenue data from financial summary tool for November 2026 only.\n- Figures are based on synthetic company data.\n\nData disclosure: Meridian Retail Group is a fictional company. All financial and operational data used in this analysis is synthetic.",
+    "model": "gpt-4.1-mini",
+    "value_checks": [
+      {
+        "metric": "total_revenue",
+        "expected": 1339124.44,
+        "matched": true,
+        "tolerance": 1339.12444
+      }
+    ],
+    "value_match_score": 100.0,
+    "tools_used": [
+      "get_financial_summary"
+    ],
+    "required_tools": [
+      "get_financial_summary"
+    ],
+    "missing_tools": [],
+    "tool_selection_score": 100.0,
+    "total_tool_calls": 1,
+    "failed_tool_calls": 0,
+    "max_tool_calls": 2,
+    "efficiency_pass": true,
+    "expected_behavior": null,
+    "manual_review": "pending",
+    "execution_seconds": 5.78,
+    "input_tokens": 2900,
+    "output_tokens": 179,
+    "total_tokens": 3079,
+    "tool_history": [
+      {
+        "tool": "get_financial_summary",
+        "arguments": {
+          "start_month": "2026-11-01",
+          "end_month": "2026-11-01"
+        },
+        "returned_records": 1,
+        "truncated": false
+      }
+    ]
+  }
+]

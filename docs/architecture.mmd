@@ -1,0 +1,24 @@
+flowchart TD
+    A[Synthetic Business Data] --> B[SQLite Database]
+    B --> C[Financial and Operational Analytics]
+    B --> D[Anomaly Detection Engine]
+    C --> E[Analytical Tools]
+    D --> E
+    E <--> F[AI Business Analyst]
+    G[Streamlit Application] <--> F
+    C --> G
+    D --> G
+    H[Manual or Scheduled n8n Trigger] --> I[Reporting Configuration]
+    I --> J[Monthly Data Validation]
+    B --> J
+    J -->|Data available| K[Automated Report Script]
+    J -->|Data unavailable| L[Skip Report]
+    K <--> F
+    K --> M[Executive Briefing]
+    K --> N[JSON Execution Log]
+    M --> O[Workflow Result Processing]
+    N --> O
+    L --> O
+    P[Evaluation Framework] <--> F
+    B --> Q[Independent SQL Reference Values]
+    Q --> P

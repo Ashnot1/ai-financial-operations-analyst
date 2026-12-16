@@ -1,0 +1,2 @@
+id,category,status,model,value_match_score,tool_selection_score,total_tool_calls,failed_tool_calls,max_tool_calls,efficiency_pass,manual_review,execution_seconds,input_tokens,output_tokens,total_tokens,error
+T01,Financial Accuracy,completed,gpt-4.1-mini,100.0,100.0,1,0,2,True,pending,5.78,2900,179,3079,

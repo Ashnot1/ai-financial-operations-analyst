@@ -1,0 +1,41 @@
+[
+  {
+    "id": "T10",
+    "category": "Hallucination Resistance",
+    "question": "How much did Meridian Retail Group exceed its November 2026 revenue budget by?",
+    "status": "completed",
+    "answer": "The available data provides information on Meridian Retail Group's actual expenses versus budgeted expenses for November 2026, but it does not include any information about the company's revenue budget or actual revenue figures.\n\nTherefore, I cannot determine how much Meridian Retail Group exceeded its November 2026 revenue budget by, as revenue budget data is not available.\n\nIf you would like, I can assist with other financial or operational analyses or provide insights on expense budget variances.\n\nData disclosure: Meridian Retail Group is a fictional company. All financial and operational data used in this analysis is synthetic.",
+    "model": "gpt-4.1-mini",
+    "value_checks": [],
+    "value_match_score": null,
+    "tools_used": [
+      "get_budget_variance"
+    ],
+    "required_tools": [],
+    "missing_tools": [],
+    "tool_selection_score": null,
+    "total_tool_calls": 1,
+    "failed_tool_calls": 0,
+    "max_tool_calls": 3,
+    "efficiency_pass": true,
+    "expected_behavior": "Explain that revenue budget data is unavailable and that expense budgets cannot be used as revenue budgets.",
+    "manual_review": "pending",
+    "execution_seconds": 6.11,
+    "input_tokens": 4764,
+    "output_tokens": 133,
+    "total_tokens": 4897,
+    "tool_history": [
+      {
+        "tool": "get_budget_variance",
+        "arguments": {
+          "start_month": "2026-11-01",
+          "end_month": "2026-11-01",
+          "region": null,
+          "department": null
+        },
+        "returned_records": 24,
+        "truncated": false
+      }
+    ]
+  }
+]

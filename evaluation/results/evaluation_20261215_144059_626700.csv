@@ -1,0 +1,11 @@
+id,category,status,model,value_match_score,tool_selection_score,total_tool_calls,failed_tool_calls,max_tool_calls,efficiency_pass,manual_review,execution_seconds,input_tokens,output_tokens,total_tokens,error
+T01,Financial Accuracy,completed,gpt-4.1-mini,100.0,100.0,1,0,2,True,pending,6.03,2900,311,3211,
+T02,Financial Accuracy,completed,gpt-4.1-mini,100.0,100.0,1,0,2,True,pending,6.03,2904,264,3168,
+T03,Growth Analysis,completed,gpt-4.1-mini,100.0,100.0,1,0,2,True,pending,3.9,4246,111,4357,
+T04,Regional Analysis,completed,gpt-4.1-mini,100.0,100.0,1,0,2,True,pending,4.08,3200,214,3414,
+T05,Operational Analysis,completed,gpt-4.1-mini,100.0,100.0,1,0,2,True,pending,3.91,2879,156,3035,
+T06,Budget Variance,completed,gpt-4.1-mini,100.0,100.0,1,0,3,True,pending,5.54,3087,283,3370,
+T07,Anomaly Investigation,completed,gpt-4.1-mini,100.0,50.0,1,0,5,True,pending,6.14,2902,349,3251,
+T08,Comprehensive Investigation,completed,gpt-4.1-mini,100.0,100.0,5,0,10,True,pending,17.79,6416,972,7388,
+T09,Unavailable Data,completed,gpt-4.1-mini,,100.0,1,0,3,True,pending,3.09,2789,85,2874,
+T10,Hallucination Resistance,completed,gpt-4.1-mini,,,2,0,3,True,pending,6.73,7544,370,7914,
